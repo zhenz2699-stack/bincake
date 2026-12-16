@@ -1,0 +1,6 @@
+{
+  "name": "Momo — Read China. Speak Mandarin.",
+  "description": "Mobile-first Mandarin Chinese reading and shadowing app for English speakers with Today drills, Explore channels, bilingual reader, pitch contours, and AI tone coaching.",
+  "requestFramePermissions": ["microphone"],
+  "majorCapabilities": ["MAJOR_CAPABILITY_SERVER_SIDE_GEMINI_API"]
+}
